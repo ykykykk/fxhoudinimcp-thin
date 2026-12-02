@@ -1,0 +1,8 @@
+venv/
+venv-*/
+.venv/
+1.3.0/
+*.zip
+*.whl
+__pycache__/
+*.py[cod]
